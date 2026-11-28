@@ -96,7 +96,7 @@ Ship the Bun process. `bun run build` writes `dist/client` and `dist/server`. `b
 
 `GET /api/health` returns `{ "ok": true }` with no session. Use it for a process check.
 
-`Dockerfile` is three stages on `oven/bun:1.4.3`: production dependencies with a frozen lockfile, the Vite client build and the server build, then `oven/bun:1.4.3-slim`. The last stage runs as the `bun` user and serves the pages, the API, Scalar, and `dist/client`. Hashed files under `/assets/` stay `immutable`. HTML stays `no-cache`. The image has no secret. `HEALTHCHECK` calls `/api/health`.
+`Dockerfile` is three stages on `oven/bun:1.4.5`: production dependencies with a frozen lockfile, the Vite client build and the server build, then `oven/bun:1.4.5-slim`. The last stage runs as the `bun` user and serves the pages, the API, Scalar, and `dist/client`. Hashed files under `/assets/` stay `immutable`. HTML stays `no-cache`. The image has no secret. `HEALTHCHECK` calls `/api/health`.
 
 ```bash
 docker build -t riot-app .

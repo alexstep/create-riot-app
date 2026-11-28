@@ -37,7 +37,7 @@
     "@riotjs/hot-reload": "10.0.0",
     "@riotjs/hydrate": "10.0.0",
     "@riotjs/parser": "10.0.0",
-    "@types/bun": "1.4.3",
+    "@types/bun": "1.4.5",
     "linkedom": "0.18.14",
     "rollup-plugin-riot": "10.0.0",
     "typescript": "7.0.2",
